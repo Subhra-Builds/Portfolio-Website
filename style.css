@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*body{
+    background-color: blueviolet;
+}*/
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    /*background-color: aqua;*/
+    background-image: linear-gradient(to right, blue,aqua);
+    color: white;
+    padding: 10px 0;
+}
+
+.logo{
+    font-size: 20px;
+    font-weight: bolder;
+     font-family: "Black Ops One", system-ui;
+}
+
+nav ul{
+    display: flex;
+    gap: 17px;
+    align-items: center;
+}
+
+nav ul li{
+    list-style-type: none;
+    font-size: 17px;
+    font-family: "Roboto", sans-serif;
+}
+
+.hero{
+    background-color: aquamarine;
+    height: 85vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: "Roboto", sans-serif;
+}
+
+.hero-left .one{
+    font-size: 60px;
+}
+
+.hero-left .two{
+    font-size: 40px;
+}
+
+.bold{
+    font-weight: bold;
+}

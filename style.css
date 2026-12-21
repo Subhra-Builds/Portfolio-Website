@@ -11,7 +11,7 @@ nav{
     display: flex;
     justify-content: space-around;
     /*background-color: aqua;*/
-    background-image: linear-gradient(to right, blue,aqua);
+    background-image: linear-gradient(to right, rgb(39, 9, 67),blue);
     color: white;
     padding: 10px 0;
 }
@@ -35,7 +35,7 @@ nav ul li{
 }
 
 .hero{
-    background-color: aquamarine;
+    background-image: linear-gradient(to right, rgb(113, 246, 113), rgb(163, 122, 239));
     height: 85vh;
     display: flex;
     justify-content: space-around;
@@ -45,6 +45,7 @@ nav ul li{
 
 .hero-left .one{
     font-size: 60px;
+    font-weight: bolder;
 }
 
 .hero-left .two{
@@ -53,4 +54,69 @@ nav ul li{
 
 .bold{
     font-weight: bold;
+}
+
+.button-container{
+    padding: 9px 0;
+}
+
+.btn{
+    padding: 7px,9px;
+    color: white;
+    background-color: blueviolet;
+    border: 2px solid rgb(9, 0, 128);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bolder;
+    margin: 0 2px;
+    transition: all 0.5s;
+
+}
+
+.btn:hover{
+    background-color: blue;
+}
+
+.project{
+    display: flex;
+    align-items: center;
+    background-image:linear-gradient(to right, rgb(180, 180, 239),rgb(185, 241, 184)); 
+    font-family: "Roboto", sans-serif;
+    padding: 22px 100px;
+}
+
+.project-image img{
+    width: 49.5vw;
+    padding: 10px;
+    border-radius: 324px;
+    margin: 20px;
+}
+
+.project-info{
+    display: flex;
+    flex-direction: column;
+    padding: 62px;
+}
+
+.project-info .text{
+    padding: 10px 0;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.project-info p{
+    padding: 12px 0;
+
+}
+
+.row-reverse{
+    flex-direction: row-reverse;
+}
+footer{
+    background-color: blue;
+    color: white;
+    padding: 8px;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
 }
